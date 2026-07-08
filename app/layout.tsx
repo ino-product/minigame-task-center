@@ -5,9 +5,6 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "小游戏中心任务活动页",
   description: "推币机任务活动页 Demo",
-  icons: {
-    icon: "/icon.svg",
-  },
 };
 
 export const viewport: Viewport = {
